@@ -84,17 +84,27 @@ Pfizer · Amgen · Bristol Myers Squibb · Boehringer Ingelheim · World Health 
 
 ---
 
-## Education & Training
 
-- **HackYourFuture Denmark** — Web Development | 2026 – Present
-- **ReDI School Denmark** — Introduction to Data Analytics | 2026
-- **ReDI School Denmark** — Introduction to Programming (Python) | 2026
+## Education & Continuous Learning
+
+**HackYourFuture Denmark** — Software Development Foundation Programme | 2026 – Present
+
+Web architecture, JavaScript, frontend and backend development, databases and generative AI.
+
 
 ## Certifications
 
+**Introduction to Data Analytics** — ReDI School of Digital Integration Denmark | December 2026
+
+Python, SQL, Pandas, data cleaning, exploratory data analysis, data visualisation, Power BI and data storytelling.
+
+**Introduction to Programming (Python)** — ReDI School of Digital Integration Denmark | June 2026
+
+Python fundamentals, problem-solving, object-oriented programming, Git/GitHub and independent project development.
+
 **Elements of AI for Business** — MinnaLearn (via HackYourFuture) | 2026
 
-AI fundamentals, practical business applications, responsible AI, bias, ethics and AI limitations.
+AI fundamentals, business applications, opportunities and limitations.
 
 ---
 
