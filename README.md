@@ -1,13 +1,101 @@
-## Hi, I'm Aysenur. 
 
-I'm based in Copenhagen, with a background in client and project management in advertising. I also completed foundation training in gastronomy in Denmark.
+# Hi, I'm Ayşenur Ardıç
 
-### What I'm learning
-- Web development with HackYourFuture.
-- Data analytics with ReDI School.
-- Elements of AI with HackYourFuture.
+**Data Analytics | Artificial Intelligence | Software Development**
 
-I previously completed ReDI School's Introduction to Programming course, where I learned the basics of Python. 
+Based in Copenhagen, Denmark
 
-### About me
-I enjoy combining creativity and structure, from cooking to coding. Here, I share my course exercises and projects as I learn.
+## About Me
+
+I have over 11 years of professional experience in advertising, client management and project management, working with international brands and organisations across different industries.
+
+I'm currently developing my skills in data analytics, artificial intelligence and software development. I'm interested in exploring data, understanding how digital solutions are built and how technology and AI can support business decisions.
+
+I enjoy discovering patterns, exploring different perspectives and connecting knowledge across disciplines.
+
+---
+
+## Technical Skills & Tools
+
+**Data Analytics**
+
+![Python](https://img.shields.io/badge/Python-2856A3?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-2856A3?style=flat-square&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2856A3?style=flat-square&logo=sqlite&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-2856A3?style=flat-square&logo=jupyter&logoColor=white)
+
+**Frontend**
+
+![HTML](https://img.shields.io/badge/HTML-AE623E?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-AE623E?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-AE623E?style=flat-square&logo=javascript&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-386F60?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-386F60?style=flat-square&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-386F60?style=flat-square)
+
+**Artificial Intelligence**
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-89618E?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-89618E?style=flat-square)
+![AI for Business](https://img.shields.io/badge/AI_for_Business-89618E?style=flat-square)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-4C5969?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-4C5969?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-4C5969?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-4C5969?style=flat-square&logo=postman&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-4C5969?style=flat-square&logo=dbeaver&logoColor=white)
+
+**Currently Learning**
+
+![Power BI](https://img.shields.io/badge/Power_BI-967322?style=flat-square)
+
+---
+
+## Selected Projects
+
+### [HackYourFuture Foundation](https://github.com/aysnrardic/hyf-foundation)
+
+Practical projects and assignments covering web architecture, JavaScript, frontend and backend development, databases and generative AI.
+
+### Danish Food Safety Data Analysis
+
+A group project exploring Danish food inspection data through Python, Pandas, data cleaning, exploratory data analysis and visualisation.
+
+### Meal Cost Calculator — Python
+
+A Python-based meal cost calculator using ingredient prices, quantities and waste factors to calculate total recipe costs, inspired by my culinary training in Denmark.
+
+---
+
+## Professional Background
+
+My professional background includes advertising strategy, client relationship management, project coordination and cross-functional collaboration.
+
+**Selected brands and organisations I have worked with:**
+
+Pfizer · Amgen · Bristol Myers Squibb · Boehringer Ingelheim · World Health Organization (WHO) · Mercedes-Benz · Danone · Vichy · McDonald's
+
+---
+
+## Education & Training
+
+- **HackYourFuture Denmark** — Web Development | 2026 – Present
+- **ReDI School Denmark** — Introduction to Data Analytics | 2026
+- **ReDI School Denmark** — Introduction to Programming (Python) | 2026
+
+## Certifications
+
+**Elements of AI for Business** — MinnaLearn (via HackYourFuture) | 2026
+
+AI fundamentals, practical business applications, responsible AI, bias, ethics and AI limitations.
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2856A3?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aysenurardic/)
