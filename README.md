@@ -62,7 +62,7 @@ I enjoy discovering patterns, exploring different perspectives and connecting kn
 
 Practical projects and assignments covering web architecture, JavaScript, frontend and backend development, databases and generative AI.
 
-### Danish Food Safety Data Analysis
+### [Danish Food Safety Data Analysis](https://github.com/aysnrardic/danish-food-safety-analysis)
 
 A group project exploring Danish food inspection data through Python, Pandas, data cleaning, exploratory data analysis and visualisation.
 
