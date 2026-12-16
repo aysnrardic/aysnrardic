@@ -66,9 +66,11 @@ Practical projects and assignments covering web architecture, JavaScript, fronte
 
 A group project exploring Danish food inspection data through Python, Pandas, data cleaning, exploratory data analysis and visualisation.
 
-### Meal Cost Calculator — Python
+### [Meal Cost Calculator — Python](https://github.com/aysnrardic/meal-cost-calculator)
 
-A Python-based meal cost calculator using ingredient prices, quantities and waste factors to calculate total recipe costs, inspired by my culinary training in Denmark.
+A Python prototype inspired by the manual kitchen costing worksheets used during my culinary training at Hotel- og Restaurantskolen in Denmark.
+
+The project represents the first step towards automating a professional food costing process, including ingredient costs, preparation losses and portion costs, with the longer-term goal of supporting menu pricing and contribution margin calculations.
 
 ---
 
