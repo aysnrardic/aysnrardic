@@ -1,5 +1,5 @@
 
-# Hi, I'm Ayşenur Ardıç
+# Hi, I'm Aysenur Ardic
 
 **Data Analytics | Artificial Intelligence | Software Development**
 
